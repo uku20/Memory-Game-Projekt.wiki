@@ -14,7 +14,7 @@ Tegu on klassikalise _memory_ mänguga ehk mängulaualt paaride otsimisega virtu
 
 * **Mänguväli.java**. Eesmärk on luua kaks mängulauda, üks, mis on siis niiöelda tühjas seisundis, kus kõik elemendid on "#" ja teine, mis täidetakse sümbolite paaridega. Meetod geneeriKate() loob niinimetatud tühja mängulaua ja meetod täidaLaud() teeb siis mängulaua, mis on täidetud. Lisaks on veel meetodid väljastaMängulaud(), mis väljastab etteantud mängulaua ja meetod valiKaks(), mis asendab etteantud indeksitel oleva tühja mängulaua elemendi täidetud mängulaua elemendiga ja mis lõpuks tagastab selle elemendi.    
 *  **Mängujuht.java**. Eesmärk on kasutajaga suhtlemine. Peamised meetodid on alusta(), mis küsib kasutajalt, mis mõõtmetes mängulauda ta soovib. Meetod küsiKaarti() küsib kasutajalt, millist mängulaua kaarti ta tahaks ümber pöörata, seda läbi x ja y koordinaadi. Ja meetod võiduRaport(), mis peale mängu lõpu teavitab kasutajat tema tulemusest. 
-* **Peaklass.java**.
+* **Peaklass.java**. Eesmärk on mängu enda toimimine, sidudes teise kahe klassi meetodeid. Lisaks on klass ootaSekundeid(), mis paneb programmi etteantud ajaks ootama.
 
 ## Protsess
 1. **Ideeloome**. Autorid jõudsid järeldusele, et projekt peab olema piisavalt jõukohane antud ajavahemikus teostamiseks ja olema võimalusel ka edasiarendatav teise rühmatööna. Valiti mängulisem plaan, mis kataks vajalikud rühmatöö nõudmised.  
