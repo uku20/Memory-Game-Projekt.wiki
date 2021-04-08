@@ -12,7 +12,7 @@ Tegu on klassikalise _memory_ mänguga ehk mängulaualt paaride otsimisega virtu
 
 ## Klasside kirjeldus  
 
-* **Mänguväli.java**. Kirjeldus siia
+* **Mänguväli.java**. Eesmärk on luua kaks mängulauda, üks, mis on siis niiöelda tühjas seisundis, kus kõik elemendid on "#" ja teine, mis täidetakse sümbolite paaridega. Meetod geneeriKate() loob niinimetatud tühja mängulaua ja meetod täidaLaud() teeb siis mängulaua, mis on täidetud. Lisaks on veel meetodid väljastaMängulaud(), mis väljastab etteantud mängulaua ja meetod valiKaks(), mis asendab etteantud indeksitel oleva tühja mängulaua elemendi täidetud mängulaua elemendiga ja mis lõpuks tagastab selle elemendi.    
 * --
 
 ## Protsess
