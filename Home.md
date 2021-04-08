@@ -36,9 +36,21 @@ Tegu on klassikalise _memory_ mänguga ehk mängulaualt paaride otsimisega virtu
 **Ajakulu:** samuti ligikaudselt 10 tundi  
 
 ## Mured/rõõmud
+* Teadmise võrra targem: memoriin pole päris see mäng, mida võiks mängida programmeerimiskeskkonna väljundaknas. Graafilise kasutajaliidesega mõned probleemid oleks jäänud ilmnemata (idee edasiarenduseks).
+* Pole veel põhjalikult kokku puutunud erindite käsitlusega Javas, mistõttu mõned erijuhud jäid ilmselt veel läbi vaatamata/lahendamata.
+* Töö lõpuks valmis tore mäng, mida oli hea näha toimimas nii nagu planeeritud.
 
 ## Hinnang tööle
+* **Programmi lõppseis.** Mäng toimib, suuresti küll eeldusel, et kasutaja toimib vastavalt juhendile, ent siiski said lahendatud mitmed olukorrad, kus esines tõrkeid. Programm pole liialt keeruline ja käsitleb kasutajaskonnale juba tuttavat kontseptsiooni. Idee poolest sobib peaaegu et igas vanuses inimestele katsetamiseks.
+* **Objektorienteeritus.** Saadi hakkama mitme klassi loomisega, võib-olla oleks pidanud veelgi rohkem keskenduma objektidele ning looma lisaklasse/erinevaid komponente mängule. Mõned Java vahendid jäid kasutamata, näiteks liidesed ja alamklassid.
+* **Koostöö.** Märkimisväärseid probleeme ei ilmnenud, murekohad said üheskoos lahendatud ja uued muudatused kiirelt tagasisidestatud.  
 
 ## Testimine, näidisprogramm
+Näited probleemsetest olukordadest:
+* Sisestatakse rea ja veeru number, programm mõistab neid kui indekseid - parandatud nii, et kasutaja sisestusest lahutatakse -1
+* Kasutaja leiab õige tähepaari. Järgmisel korral võib ta koordinaatideks pakkuda juba leitud paari koordinaadid - selline olukord pole enam lubatud, kattest saab valida ainult elemente, mis pole tähed
+* Sobivad laua mõõdud on 4 ja 6. Kui sisestatakse midagi muud, lõpeb mäng veateatega - kontrollitakse sisendväärtust karmimalt, nüüd küsitakse mõõtu seni, kuni sisestatakse lubatud täisarvud
+* Mängule tekitati skoor. Algselt nii, et iga õige lisab skoorile +5, vale -3 - liiga karm hinnang, esimesed punktid lisanduvad nüüd alles siis, kui arvatakse midagi õigesti, punktide jaotus on rohkem proportsioonis laua suurusega
+
 
  
