@@ -27,13 +27,13 @@ Tegu on klassikalise _memory_ mänguga ehk mängulaualt paaride otsimisega virtu
 6. **Dokumentatsioon, kommenteerimine**. Kirjutati valmis projekti kirjeldus ja viimase lihvina lisati programmile kommentaarid.
 
 ## Liikmete panus
-* **Uku** - töötas peaasjalikult mängulaua tööloogika ehitamise ja selle katsetamise alal. Uku tegi valmis esimese versiooni klassist Mänguväli, mis jäi suures pildis muutumatuks töö lõpuni. Lisaks oli tema ülesanne välja mõelda, kuidas peaks korduv sisendi küsimine toimima peaklassis. Kokkuvõtlikult oli tegev protsessi igas osas, põhiliselt etappides 2, 4, 5 ja 6. 
-**Loodud klassid/meetodid: **Mänguväli.java, klassis Peaklass.java meetod _ootaSekundeid_ ning peameetodi põhiline töö (_while_-tsükkel), täiendas klassi Mängujuht vajalikuga (nt _get_- ja _set_-meetodid)
-**Ajakulu: ** orienteeruvalt 10 tundi
+* **Uku** - töötas peaasjalikult mängulaua tööloogika ehitamise ja selle katsetamise alal. Uku tegi valmis esimese versiooni klassist Mänguväli, mis jäi suures pildis muutumatuks töö lõpuni. Lisaks oli tema ülesanne välja mõelda, kuidas peaks korduv sisendi küsimine toimima peaklassis. Kokkuvõtlikult oli tegev protsessi igas osas, põhiliselt etappides 2, 4, 5 ja 6.   
+**Loodud klassid/meetodid:** Mänguväli.java, klassis Peaklass.java meetod _ootaSekundeid_ ning peameetodi põhiline töö (_while_-tsükkel), täiendas klassi Mängujuht vajalikuga (nt _get_- ja _set_-meetodid)  
+**Ajakulu:** orienteeruvalt 10 tundi  
 
-* **Mariliis** - pakkus välja projekti idee, vastutas kasutajaga suhtlemise ning ekraanile väljastuse eest. Täiendas klassi Mänguväli nii, et kasutatud muutujad oleksid esitatud isendiväljadena, lisas konstruktori ja _get_-meetodid ning kogus osa klassi tööst kokku meetodisse _genereeriKate_. Jättes välja protsessi etapi 2, oli samuti tegev igas astmes. 
-**Loodud klassid/meetodid:** Mängujuht.java ja selle meetodid, täiendused teistes klassides
-**Ajakulu:** samuti ligikaudselt 10 tundi
+* **Mariliis** - pakkus välja projekti idee, vastutas kasutajaga suhtlemise ning ekraanile väljastuse eest. Täiendas klassi Mänguväli nii, et kasutatud muutujad oleksid esitatud isendiväljadena, lisas konstruktori ja _get_-meetodid ning kogus osa klassi tööst kokku meetodisse _genereeriKate_. Jättes välja protsessi etapi 2, oli samuti tegev igas astmes, põhitöö etappides 3, 5, 6.  
+**Loodud klassid/meetodid:** Mängujuht.java ja selle meetodid, täiendused teistes klassides  
+**Ajakulu:** samuti ligikaudselt 10 tundi  
 
 ## Mured/rõõmud
 
